@@ -686,6 +686,30 @@ h2 a.h-link, h2 a.h-link:hover, h2 a.h-link:focus-visible { color: inherit; }
 .post-list li{background:#fff;border:1px solid #d5dbe6;border-radius:10px;padding:1.2rem 1.3rem}
 .post-list h2{margin:0 0 .3rem;font-size:1.35rem}
 .guide-fig{margin:0 0 1.6rem}.guide-fig img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #d5dbe6}.guide-fig figcaption{font-size:.9rem;color:#5a667d;margin-top:.45rem}
+.guide-hero{max-width:980px;margin:0 auto 2.75rem}.guide-hero .guide-fig{margin:0}
+.guide-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:clamp(2rem,5vw,4.5rem);align-items:start}
+.guide-body{min-width:0}
+.guide-body h2{font-size:clamp(1.7rem,3vw,2.15rem);margin:3rem 0 1rem;padding-top:1.6rem;border-top:1px solid #d5dbe6;scroll-margin-top:92px}
+.guide-body .gfacts+h2{margin-top:0;border-top:0;padding-top:0}
+.guide-body>h2:first-child{margin-top:0;border-top:0;padding-top:0}
+.guide-body p,.guide-body ol,.guide-body ul{margin:0 0 1.1rem;line-height:1.75;max-width:68ch}
+.guide-body li{margin:.4rem 0}
+.guide-side{position:sticky;top:104px;display:grid;gap:1.1rem}
+.side-card{background:#fff;border:1px solid #d5dbe6;border-radius:12px;padding:1.2rem 1.3rem}
+.side-card h2{font-size:1.2rem;margin:0 0 .6rem}
+.side-card p{margin:0 0 1rem;font-size:.97rem}
+.side-card ul{list-style:none;margin:0;padding:0}
+.side-card li a{display:block;padding:.4rem 0;text-decoration:none}
+.side-card li a:hover{text-decoration:underline}
+.side-cta{background:#14213d;border-color:#14213d;color:#e8edf7}.side-cta h2{color:#fff}
+.gfacts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.9rem;margin:0 0 2.5rem}
+.gfact{background:#eef2f8;border-radius:12px;padding:1rem 1.1rem;display:grid;gap:.25rem}
+.gfact span{font-size:.85rem;color:#5a667d;display:block}.gfact b{display:block;font-size:1.02rem;line-height:1.3}
+@media(max-width:900px){.guide-layout{grid-template-columns:minmax(0,1fr)}.guide-side{position:static}}
+.guides-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;margin-top:1.4rem}
+.guide-card{display:grid;gap:.4rem;background:#fff;border:1px solid #d5dbe6;border-radius:12px;padding:1.2rem 1.3rem;text-decoration:none;color:inherit;transition:border-color .15s}
+.guide-card:hover{border-color:#b8944f}.guide-card b{font-size:1.15rem}.guide-card span{color:#44506a;font-size:.97rem}
+.guide-link{font-weight:600}.guide-link-row{margin:0}
 .draft-index li{margin:.7rem 0}
 /* footer overflow fix at 320px */
 .footer-grid>*{min-width:0}
