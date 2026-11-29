@@ -666,6 +666,7 @@ h2 a.h-link, h2 a.h-link:hover, h2 a.h-link:focus-visible { color: inherit; }
 /* --- draft additions --- */
 .draft-ribbon{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#8a1c1c;color:#fff;text-align:center;font:600 13px/1 'Source Sans 3',sans-serif;padding:9px 8px calc(9px + env(safe-area-inset-bottom,0px));letter-spacing:.02em}
 .confirm{background:#fff3b0;padding:0 .25em;border-radius:3px}
+.faq-all{justify-self:start;font:inherit;font-weight:600;font-size:.95rem;color:#1c2b4a;background:none;border:1px solid #b9c3d6;border-radius:999px;padding:.4rem 1rem;cursor:pointer;margin:.2rem 0 .6rem}.faq-all:hover{border-color:#1c2b4a;background:#eef2f8}
 .faq details{border-bottom:1px solid #d5dbe6;padding:.9rem 0}
 .faq summary{cursor:pointer;font-weight:600;font-size:1.08rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
 .faq summary::-webkit-details-marker{display:none}
