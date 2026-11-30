@@ -650,15 +650,15 @@ h2 a.h-link, h2 a.h-link:hover, h2 a.h-link:focus-visible { color: inherit; }
 .page-head-photo h1, .page-head-photo .lead { margin-inline: 0; }
 .page-head-photo .ph-text { max-width: 29rem; }
 .page-head-photo .ph-photo { position: absolute; z-index: -1; right: 0; top: 0; bottom: 0; width: min(48%, 700px); background: url(assets/aman-theatre.jpg) 60% 30% / cover no-repeat;
-  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 55%), linear-gradient(to top, transparent 0, #000 22%);
-  -webkit-mask-composite: source-in; mask-image: linear-gradient(to right, transparent 0, #000 55%), linear-gradient(to top, transparent 0, #000 22%); mask-composite: intersect;
+  -webkit-mask-image: radial-gradient(ellipse 46% 52% at 38% 50%, #000 42%, rgba(0,0,0,.5) 66%, transparent 92%), linear-gradient(to right, transparent 0, #000 22%); -webkit-mask-composite: source-in;
+  mask-image: radial-gradient(ellipse 46% 52% at 38% 50%, #000 42%, rgba(0,0,0,.5) 66%, transparent 92%), linear-gradient(to right, transparent 0, #000 22%); mask-composite: intersect;
   animation: phfade 1.2s ease-out both; }
 @keyframes phfade { from { opacity: 0; } to { opacity: .92; } }
 @media (prefers-reduced-motion: reduce) { .page-head-photo .ph-photo { animation: none; } }
 @media (max-width: 760px) {
   .page-head-photo { display: block; min-height: 0; padding-block: 0; }
   .page-head-photo .ph-photo { position: relative; width: 100%; height: auto; aspect-ratio: 1100 / 1016; background-position: 50% 0; background-size: 100% auto;
-    -webkit-mask-image: linear-gradient(to top, transparent 0, #000 55%); mask-image: linear-gradient(to top, transparent 0, #000 55%); -webkit-mask-composite: source-over; mask-composite: add; }
+    -webkit-mask-image: radial-gradient(ellipse 50% 52% at 40% 52%, #000 42%, rgba(0,0,0,.5) 66%, transparent 92%); mask-image: radial-gradient(ellipse 50% 52% at 40% 52%, #000 42%, rgba(0,0,0,.5) 66%, transparent 92%); }
   .page-head-photo > .wrap { margin-top: -36px; position: relative; padding-bottom: 2.5rem; }
 }
 .page-head-photo .jump { justify-content: flex-start; }
