@@ -111,7 +111,7 @@ var secs=links.map(function(a){return document.getElementById(a.getAttribute('hr
 function act(){var y=(hdr?hdr.getBoundingClientRect().height:70)+90,cur=null;secs.forEach(function(s){if(s.getBoundingClientRect().top<=y)cur=s.id});links.forEach(function(a){a.classList.toggle('on',!!cur&&a.getAttribute('href')==='#'+cur)})}
 window.addEventListener('scroll',act,{passive:true});act();})();</script><script>(function(){document.querySelectorAll('.faq-all').forEach(function(b){var box=b.nextElementSibling;function upd(){var ds=box.querySelectorAll('details'),all=[].every.call(ds,function(x){return x.open});b.textContent=all?'Collapse all':'Expand all';b.setAttribute('aria-expanded',all?'true':'false')}b.addEventListener('click',function(){var ds=box.querySelectorAll('details'),all=[].every.call(ds,function(x){return x.open});[].forEach.call(ds,function(x){x.open=!all});upd()});box.addEventListener('toggle',upd,true);upd()})})();</script>
 <div class="cookie-bar" id="cookieBar" role="region" aria-label="Cookies" hidden>
-  <p>This site uses only the cookies it needs to work. With your permission it may also use analytics cookies to see how it is used. See the <a href="privacy.html#cookies">privacy notice</a>.</p>
+  <p>This site uses only the cookies it needs to work. With your permission it may also use analytics and advertising measurement cookies to see how it is used and whether advertisements lead to appointment requests. See the <a href="privacy.html#cookies">privacy notice</a>.</p>
   <div class="cookie-actions">
     <button type="button" class="cookie-btn cookie-accept" data-choice="accepted">Accept</button>
     <button type="button" class="cookie-btn cookie-decline" data-choice="declined">Decline</button>

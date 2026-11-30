@@ -81,8 +81,30 @@
       s.setAttribute('data-cf-beacon', '{"token": "f1adde8be0bd4f67a1f9df09eba98cd6"}');
       document.head.appendChild(s);
     }
+    if (v === 'accepted' && !document.getElementById('adsTag')) {
+      /* Google Ads tag: loads only after Accept, and measures appointment requests only */
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      var g = document.createElement('script');
+      g.id = 'adsTag'; g.async = true; g.src = 'https://www.googletagmanager.com/gtag/js?id=AW-17974002636';
+      document.head.appendChild(g);
+      window.gtag('js', new Date());
+      window.gtag('set', 'allow_ad_personalization_signals', false);
+      window.gtag('config', 'AW-17974002636');
+    }
     try { document.dispatchEvent(new CustomEvent('ak-cookie-choice', { detail: v })); } catch (e) {}
   }
+  /* Count a submitted appointment request (the Tally form posts a message to this page; no answers are read or sent) */
+  var sentConv = false;
+  window.addEventListener('message', function (e) {
+    if (e.origin !== 'https://tally.so' || sentConv || window.akCookieChoice !== 'accepted' || !window.gtag) { return; }
+    var d = e.data;
+    if (typeof d === 'string') { try { d = JSON.parse(d); } catch (x) { return; } }
+    if (d && d.event === 'Tally.FormSubmitted' && (!d.payload || !d.payload.formId || d.payload.formId === 'PR1qbB')) {
+      sentConv = true;
+      window.gtag('event', 'ads_conversion_Book_appointment_1', {});
+    }
+  });
   if (bar) {
     var saved = get();
     if (saved) { apply(saved); } else { bar.hidden = false; }
