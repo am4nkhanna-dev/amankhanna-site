@@ -657,8 +657,8 @@ h2 a.h-link, h2 a.h-link:hover, h2 a.h-link:focus-visible { color: inherit; }
 @media (prefers-reduced-motion: reduce) { .page-head-photo .ph-photo { animation: none; } }
 @media (max-width: 760px) {
   .page-head-photo { display: block; min-height: 0; padding-block: 0; }
-  .page-head-photo .ph-photo { position: relative; right: auto; top: auto; width: 92%; height: auto; margin-inline: auto; aspect-ratio: 1100 / 1016; background-position: 50% 0; background-size: 100% auto;
-    -webkit-mask-image: radial-gradient(ellipse 52% 52% at 50% 50%, #000 48%, rgba(0,0,0,.5) 72%, transparent 96%); mask-image: radial-gradient(ellipse 52% 52% at 50% 50%, #000 48%, rgba(0,0,0,.5) 72%, transparent 96%); }
+  .page-head-photo .ph-photo { position: relative; right: auto; top: auto; width: 100%; height: auto; aspect-ratio: 1100 / 1016; background-position: 50% 0; background-size: cover;
+    -webkit-mask-image: linear-gradient(to right, transparent 0, #000 30%), linear-gradient(to top, transparent 0, #000 30%), linear-gradient(to left, transparent 0, #000 50%); -webkit-mask-composite: source-in; mask-image: linear-gradient(to right, transparent 0, #000 30%), linear-gradient(to top, transparent 0, #000 30%), linear-gradient(to left, transparent 0, #000 50%); mask-composite: intersect; }
   .page-head-photo > .wrap { margin-top: -36px; position: relative; padding-bottom: 2.5rem; }
 }
 .page-head-photo .jump { justify-content: flex-start; }
