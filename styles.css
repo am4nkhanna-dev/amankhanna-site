@@ -657,7 +657,7 @@ h2 a.h-link, h2 a.h-link:hover, h2 a.h-link:focus-visible { color: inherit; }
 @media (prefers-reduced-motion: reduce) { .page-head-photo .ph-photo { animation: none; } }
 @media (max-width: 760px) {
   .page-head-photo { display: block; min-height: 0; padding-block: 0; }
-  .page-head-photo .ph-photo { position: relative; width: 100%; height: 300px; background-position: 62% 22%; background-size: 118% auto;
+  .page-head-photo .ph-photo { position: relative; width: 100%; height: auto; aspect-ratio: 1100 / 1016; background-position: 50% 0; background-size: 100% auto;
     -webkit-mask-image: linear-gradient(to top, transparent 0, #000 55%); mask-image: linear-gradient(to top, transparent 0, #000 55%); -webkit-mask-composite: source-over; mask-composite: add; }
   .page-head-photo > .wrap { margin-top: -36px; position: relative; padding-bottom: 2.5rem; }
 }
