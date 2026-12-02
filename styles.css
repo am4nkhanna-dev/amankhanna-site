@@ -663,6 +663,10 @@ h2 a.h-link, h2 a.h-link:hover, h2 a.h-link:focus-visible { color: inherit; }
 }
 .page-head-photo .jump { justify-content: flex-start; }
 
+.area li a { color: inherit; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 0.2em; }
+.area li a:hover, .area li a:focus-visible { color: var(--ink, inherit); text-decoration-color: currentColor; }
+.condition { scroll-margin-top: 6.5rem; }
+
 /* --- draft additions --- */
 .draft-ribbon{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#8a1c1c;color:#fff;text-align:center;font:600 13px/1 'Source Sans 3',sans-serif;padding:9px 8px calc(9px + env(safe-area-inset-bottom,0px));letter-spacing:.02em}
 .confirm{background:#fff3b0;padding:0 .25em;border-radius:3px}
