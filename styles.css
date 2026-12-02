@@ -531,13 +531,8 @@ small, .kind, .chips li, .fee .what { text-wrap: balance; }
 }
 
 /* Home: treatment cards are clickable as a whole; the gold underline appears on hover and focus */
-.area { position: relative; cursor: pointer; }
-.area h3 a { text-decoration-color: transparent; transition: text-decoration-color 0.2s ease; }
-.area h3 a::after { content: ""; position: absolute; inset: 0; }
-.area:hover h3 a, .area h3 a:focus-visible { text-decoration-color: var(--gold); }
-.area h3 a:hover { color: var(--ink); }
-.area h3 a:focus-visible { outline: none; }
-.area:has(a:focus-visible) { outline: 3px solid var(--blue); outline-offset: 6px; border-radius: 2px; }
+.area h3 a { transition: color 0.2s ease; }
+.area h3 a:hover { color: var(--bronze); }
 .area p, .area li { font-size: 1rem; text-wrap: balance; }
 .area .keep-pair { text-wrap: wrap; }
 
