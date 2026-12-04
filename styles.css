@@ -665,6 +665,11 @@ h2 a.h-link, h2 a.h-link:hover, h2 a.h-link:focus-visible { color: inherit; }
 .area h3 a { text-decoration-color: var(--line); text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
 .area h3 a:hover, .area h3 a:focus-visible { text-decoration-color: currentColor; }
 
+.pmi { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem 1.25rem; list-style: none; margin: 0.5rem 0 0; padding: 0; align-items: center; }
+.pmi li { display: flex; align-items: center; justify-content: center; height: 3.2rem; }
+.pmi img { max-height: 100%; max-width: 100%; width: auto; height: auto; object-fit: contain; }
+@media (max-width: 640px) { .pmi { grid-template-columns: repeat(2, 1fr); } .pmi li { height: 3rem; } }
+
 /* --- draft additions --- */
 .draft-ribbon{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#8a1c1c;color:#fff;text-align:center;font:600 13px/1 'Source Sans 3',sans-serif;padding:9px 8px calc(9px + env(safe-area-inset-bottom,0px));letter-spacing:.02em}
 .confirm{background:#fff3b0;padding:0 .25em;border-radius:3px}
