@@ -102,7 +102,7 @@
     if (typeof d === 'string') { try { d = JSON.parse(d); } catch (x) { return; } }
     if (d && d.event === 'Tally.FormSubmitted' && (!d.payload || !d.payload.formId || d.payload.formId === 'PR1qbB')) {
       sentConv = true;
-      window.gtag('event', 'ads_conversion_Book_appointment_1', {});
+      window.gtag('event', 'conversion', { send_to: 'AW-17974002636/ZgnMCPiLjMUdEMyH1vpC' });
     }
   });
   if (bar) {
