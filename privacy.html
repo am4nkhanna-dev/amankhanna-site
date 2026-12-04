@@ -57,6 +57,8 @@
       <p>The appointment form is provided by Tally, which stores submissions on Mr Khanna's behalf. Patient reviews are displayed by Doctify, and fonts are supplied by Google Fonts. These services may record technical information such as your IP address when their content loads.</p>
       <h2 id="cookies">Cookies</h2>
       <p>This website sets only the cookies and similar storage it needs to work, plus a note of your cookie choice on your own device. If you choose Accept, the site also uses Cloudflare Web Analytics to count visits, pages viewed, countries and device types, without tracking you across other websites. It also loads the Google Ads tag, which lets Mr Khanna see whether a Google advertisement led to an appointment request. The tag records only that a request was sent, not what you wrote in it, and the site switches off personalised advertising for it. Both load only after you choose Accept. Declining does not affect how you use the site. Content supplied by Doctify, Tally and Google Fonts may set its own cookies when it loads. You can change your choice at any time with Cookie settings in the footer.</p>
+      <h2>Counting visits</h2>
+      <p>To see which pages are useful, this website counts visits with a small counter run by Mr Khanna. For each page viewed, or each time a call, WhatsApp, email or appointment request link is selected, it records the date, the page, the website you came from, your country, and whether you used a phone or a computer. It does not record your IP address, it does not use cookies, and it cannot identify you or follow you from one visit to the next.</p>
       <h2>Your rights</h2>
       <p>You can ask to see, correct or delete the information held about you by contacting Farah Baig at <a href="mailto:farahbaig@protonmail.com">farahbaig@protonmail.com</a>. If you are unhappy with how your information has been handled you can complain to the Information Commissioner's Office at <a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk</a>.</p>
       <h2>Clinical notes and AI note-taking in clinic</h2>
@@ -118,6 +120,7 @@
     <button type="button" class="cookie-btn cookie-decline" data-choice="declined">Decline</button>
   </div>
 </div>
+<script>(function(){var U='https://amankhanna-analytics.am4nkhanna.workers.dev';function send(e){try{var d=JSON.stringify({p:location.pathname,r:document.referrer,e:e});if(navigator.sendBeacon){navigator.sendBeacon(U,new Blob([d],{type:'text/plain'}));}else{fetch(U,{method:'POST',body:d,keepalive:true});}}catch(x){}}send('view');document.addEventListener('click',function(ev){var a=ev.target.closest&&ev.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';if(h.indexOf('tel:')===0)send('call');else if(h.indexOf('wa.me')>-1)send('whatsapp');else if(h.indexOf('mailto:')===0)send('email');else if(h.indexOf('tally.so')>-1||h.indexOf('#request')>-1)send('book');});})();</script>
 <script src="site.js?v=c532d375"></script>
 </body>
 </html>
