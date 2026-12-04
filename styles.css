@@ -165,8 +165,8 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .condition h3 { font-size: 1.4rem; }
 .condition p { color: var(--slate); }
 .condition a { font-weight: 600; justify-self: start; }
-.jump { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin-top: 1.5rem; }
-.jump a { color: var(--gold-pale); }
+.jump { display: flex; flex-wrap: wrap; gap: 0.9rem 1.75rem; margin-top: 2.25rem; line-height: 1.5; }
+.jump a { color: var(--gold-pale); text-underline-offset: 0.3em; }
 
 /* Footer */
 .site-footer { background: var(--midnight); color: var(--on-dark-soft); padding-block: 3rem 2rem; font-size: 1rem; }
